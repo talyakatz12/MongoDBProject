@@ -1,0 +1,312 @@
+{
+	"info": {
+		"_postman_id": "a2cef296-d6d0-44f6-9eff-0fd56528bc08",
+		"name": "ProjectTalyaAPI",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48506362",
+		"_collection_link": "https://taliakatz123456-1818555.postman.co/workspace/%25D7%2598%25D7%259C%25D7%2599%25D7%2594-%25D7%259B%25D7%25A5's-Workspace~f46023c1-4261-4f73-89ff-5cdb010d97b2/collection/48506362-a2cef296-d6d0-44f6-9eff-0fd56528bc08?action=share&source=collection_link&creator=48506362"
+	},
+	"item": [
+		{
+			"name": "http://localhost:3001/users/login",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"talya1@example.com\",\r\n  \"password\": \"123456\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3001/users/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"users",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "x-api-key",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNhYTgwZmY4ZDhiZDRkMTNlMjc0ZDYiLCJyb2xlIjoiVVNFUiIsIm5hbWUiOiJUYWx5YU5ldyIsImVtYWlsIjoidGFseWExQGV4YW1wbGUuY29tIiwiaWF0IjoxNzU4MTEyMDY3LCJleHAiOjE3NTg3MTY4Njd9.ll4ihfoi7qXC1xcVjQJvEfFKoDlpQKvbpSdbVY0K4nE",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"lego1\",\r\n  \"info\": \"set\",\r\n  \"category\": \"lego\",\r\n  \"img_url\": \"http://pic\",\r\n  \"price\": 79\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3001/toys",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys?skip=10",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3001/toys?skip=10",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys"
+					],
+					"query": [
+						{
+							"key": "skip",
+							"value": "10"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/search?s=lego",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3001/toys/search?s=lego",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"search"
+					],
+					"query": [
+						{
+							"key": "s",
+							"value": "lego"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/category/lego",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3001/toys/category/lego",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"category",
+						"lego"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/prices?min=50&max=200",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3001/toys/prices?min=50&max=200",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"prices"
+					],
+					"query": [
+						{
+							"key": "min",
+							"value": "50"
+						},
+						{
+							"key": "max",
+							"value": "200"
+						}
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/single/68cab55a238ec4cd59bc9d42",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3001/toys/single/68cab55a238ec4cd59bc9d42",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"single",
+						"68cab55a238ec4cd59bc9d42"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/count",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3001/toys/count",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"count"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/68cab55a238ec4cd59bc9d42",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "text"
+					},
+					{
+						"key": "x-api-key",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNhYTgwZmY4ZDhiZDRkMTNlMjc0ZDYiLCJyb2xlIjoiVVNFUiIsIm5hbWUiOiJUYWx5YU5ldyIsImVtYWlsIjoidGFseWExQGV4YW1wbGUuY29tIiwiaWF0IjoxNzU4MTEyMDY3LCJleHAiOjE3NTg3MTY4Njd9.ll4ihfoi7qXC1xcVjQJvEfFKoDlpQKvbpSdbVY0K4nE",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"lego1-updated\",\r\n  \"info\": \"set\",\r\n  \"category\": \"lego\",\r\n  \"img_url\": \"http://pic\",\r\n  \"price\": 120\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3001/toys/68cab55a238ec4cd59bc9d42",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"68cab55a238ec4cd59bc9d42"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:3001/toys/68cab55a238ec4cd59bc9d42",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "x-api-key",
+						"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2OGNhYTgwZmY4ZDhiZDRkMTNlMjc0ZDYiLCJyb2xlIjoiVVNFUiIsIm5hbWUiOiJUYWx5YU5ldyIsImVtYWlsIjoidGFseWExQGV4YW1wbGUuY29tIiwiaWF0IjoxNzU4MTEyMDY3LCJleHAiOjE3NTg3MTY4Njd9.ll4ihfoi7qXC1xcVjQJvEfFKoDlpQKvbpSdbVY0K4nE",
+						"type": "text"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:3001/toys/68cab55a238ec4cd59bc9d42",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3001",
+					"path": [
+						"toys",
+						"68cab55a238ec4cd59bc9d42"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
